@@ -15,7 +15,7 @@
 |  Material   |     NO        |     NO    |
  
 | SUBSYSTEM 2 | Subsystem   1 |Subsystem 3| 
-|----------   |---------------|-----------|          
+|----------   |---------------|-----------|       
 |   Spatial   |     NO        |     NO    |
 |   Data      |     YES       |     YES   |
 |  Material   |     NO        |     NO    |
@@ -25,6 +25,12 @@
 |   Spatial   |     NO        |     NO    |
 |   Data      |     YES       |     YES   |
 |  Material   |     NO        |     NO    |
+
+
+![Alt text](
+<img width="396" alt="Capture" src="https://github.com/user-attachments/assets/2a6cedc8-f2ad-44d0-903d-573b72417956">
+)
+
 
 
 
