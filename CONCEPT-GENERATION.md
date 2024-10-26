@@ -16,10 +16,6 @@ graph TD
     E --> O[CROSS]
     E --> P[ROLL]
 ```
-        
-
-
-
 
 
 
