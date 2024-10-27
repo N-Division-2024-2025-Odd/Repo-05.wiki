@@ -20,3 +20,11 @@
 | 17. How should the maintenance be?                  | Easy maintenance       | YES       |          |            |
 | 18. How should the outlook be?                       | Aesthetically pleasing  | YES       |          |            |
 | 19. How many types of folds should the machine do?  | Straight / Roll        |           | YES      |            |
+
+
+PROBLEM DEFINITION:<br>
+1.1)Design a fabric folding machine that can automatically fold different clothes like shirts,pants and kurta, which is portable, efficient and user friendly.
+
+1.2) Design a fabric folding machine that is particularly meant for personal use which can automatically fold different types of clothes like shirts, pants and kurta. The machine should sense the fabric before beginning the folding process and perform straight / roll folds as per user's requirement and finally alert after folding the fabric. It should be portable, efficient, and user friendly. 
+
+1.3) Design an efficient, portable and aesthetically pleasing fabric folding machine for personal use that can automatically fold different type of clothes like shirt, pant and kurta. The machine should be user-friendly with a simple interface, require minimal maintenance, and have a modern look, ideally in black. Key functionalities of the machine include the ability to sense the fabric, perform both straight and roll folds and alert the user when is folding is complete. The machine should be compact and lightweight (no more than 2 kg), operate at a speed of 20 sec/cloth and fold only one piece of fabric at a time. It should have a budget friendly target price of Rs.3000, include a minimum 1 year warranty and run at a stretch for 2 hours without any interruption.
