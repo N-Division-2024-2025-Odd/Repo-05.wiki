@@ -1,0 +1,54 @@
+
+Task 1- Assign weights to the objectives
+
+
+| Objectives      | Weights |
+|-----------------|---------|
+| Maintenance      | 7       |
+| Cost             | 9       |
+| Portability      | 5       |
+| Semi Automatic    | 6       |
+| User Friendly    | 6       |    
+
+
+| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|-------------------|---------|----------|----------|----------|----------|
+| Maintenance       | 7       | datum    | (+)      | -        | -        |
+| Cost              | 9       | datum    | -        | - -      | - -      |
+| Portability       | 5       | datum    | (+)      | (+)      | (+)      |
+| Semi Automatic     | 6       | datum    | -        | (+)      | -        |
+| User Friendly     | 6       | datum    | -        | -        | (+)      |
+| Score (+)        |         | 18       | 11       | 11       |          |
+| Score (-)        |         | -21      | -17      | -44      |          |
+| Total             |         | 0        | -3       | -6       | -33      |
+
+
+
+
+
+
+
+
+ Design No. | Objective      | Score Allocated | Justification for the Score                                       |
+|------------|----------------|------------------|-------------------------------------------------------------------|
+| 1          | Maintenance    | 9                | IT IS EASY TO MAINTAIN AS NO HIGH TECH ACCESSORIES ARE USED      |
+|            | Cost           | 8                | LOW COST ITEMS ARE USED                                           |
+|            | Portability    | 6                | EASY TO PORT AS IT OCCUPIES LESS SPACE AND THE PRODUCT IS LIGHT IN WEIGHT |
+|            | Semi automatic  | 4                | HERE ALMOST ALL THE WORK IS DONE BY HANDS ONLY                   |
+|            | User friendly   | 7                | EASY TO UNDERSTAND AND USE                                       |
+| 2          | Maintenance    | 4                | NOT EASY TO MAINTAIN AS COSTLY ACCESSORIES USED                  |
+|            | Cost           | 3                | VERY HIGH AS MANY COSTLY ACCESSORIES ARE INCLUDED                 |
+|            | Portability    | 1                | CANNOT BE PORTABLE AS EACH PART HAS TO DISMANTLED TO PORT IT     |
+|            | Semi automatic  | 9                | ALL WORK IS DONE BY ROBOTIC AND MECHANICAL ARM                   |
+|            | User friendly   | 8                | AS NO HUMAN EFFORT IS NEEDED IT'S FRIENDLY TO USE                 |
+| 3          | Maintenance    | 6                | NORMAL ACCESSORIES USED THAT NEED LESS CARE                       |
+|            | Cost           | 5                | MILD COSTLY ACCESSORIES USED                                       |
+|            | Portability    | 3                | AS ROBOTIC ARM IS USED IT IS HARD TO PORT                        |
+|            | Semi automatic  | 8                | ALMOST EVERYTHING IT DOES ON ITS OWN                              |
+|            | User friendly   | 9                | NEGLIGIBLE HUMAN EFFORT NEEDED                                    |
+| 4          | Maintenance    | 5                | SOMEWHAT HARD AS MANY ACCESSORIES ARE USED                        |
+|            | Cost           | 4                | SENSORS COST IS MORE AND THE BELT ALSO                           |
+|            | Portability    | 1                | AS MANY ACCESSORIES THAT ARE USED NEED TO BE FITTED TO A CERTAIN PLACE |
+|            | Semi automatic  | 7                | LESS WORK IS GIVEN TO HANDS                                       |
+|            | User friendly   | 8                | MINIMISED HUMAN EFFORT NEEDED                                     |
+
