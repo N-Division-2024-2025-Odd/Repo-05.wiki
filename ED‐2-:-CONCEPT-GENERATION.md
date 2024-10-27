@@ -6,9 +6,9 @@ graph TD
     A --> C[HANDLING OF FOLDED FABRIC]
     A --> D[INDICATION]
     A --> E[TYPES OF FOLDING]
-    B --> F[SENSE THE FABRIC]
-    F --> G[STRETCHING FABRIC]
-    G --> H[FABRIC FEEDING]
+    B --> F[ FABRIC FEEDING]
+    F --> G[SENSE THE FABRIC ]
+    G --> H[STRETCHING FABRIC]
     H --> I[ALINGNMENT SENSING]
     C --> J[STACKING]
     D --> L[ALERT AFTER USE]
@@ -16,6 +16,10 @@ graph TD
     E --> N[STRAIGHT]
     E --> O[CROSS]
     E --> P[ROLL]
+    I --> Q[MOVEMENT OF FLAPS]
+    Q --> R[FOLDING FLAPS]
+    R --> S[MOVEMENT OF FABRIC]
+
 ```
 
 
