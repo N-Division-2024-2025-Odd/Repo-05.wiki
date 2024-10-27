@@ -28,7 +28,9 @@
 
 
 FUNCTIONAL CLUSTERING(images/
-![image].png)
+
+![image](https://github.com/user-attachments/assets/7b8493ae-5b2c-4b16-899e-151a987cf136)
+.png)
 
 
 
