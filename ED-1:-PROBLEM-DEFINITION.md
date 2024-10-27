@@ -26,8 +26,12 @@ PROBLEM DEFINITION:<br>
 
 1.1)Design a fabric folding machine that can automatically fold different clothes like shirts,pants and kurta, which is portable, efficient and user friendly. |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | --
-1.2) Design a fabric folding machine that is particularly meant for personal use which can automatically fold different types of clothes like shirts, pants and kurta. To make it more convenient it should be user friendly and should require minimum maintenance. The machine should be compact and lightweight (should not weigh more than 2 kg),  so that it is easily portable. The machine should be efficient and operate at a speed of 20 sec/cloth and fold only one piece of fabric at a time. The machine should have an aesthetically pleasing outlook with a sleek black design. The overall budget  should be limited to Rs. 3000  and it should be able to operate continuously for at least 2 hours and include a minimum 1 year warranty.
--- | --
+
+
+
+
+1.2) Design a fabric folding machine that is particularly meant for personal use which can automatically fold different types of clothes like shirts, pants and kurta. To make it more convenient it should be user friendly and should require minimum maintenance. The machine should be compact and lightweight (should not weigh more than 2 kg),  so that it is easily portable. The machine should be efficient and operate at a speed of 20 sec/cloth and fold only one piece of fabric at a time. The machine should have an aesthetically pleasing outlook with a sleek black design. The overall budget  should be limited to Rs. 3000  and it should be able to operate continuously for at least 2 hours and include a minimum 1 year warranty. 
+
 
 
 
