@@ -18,8 +18,8 @@ Task 1- Assign weights to the objectives
 | Portability       | 5       | datum    | (+)      | (+)      | (+)      |
 | Semi Automatic     | 6       | datum    | -        | (+)      | -        |
 | User Friendly     | 6       | datum    | -        | -        | (+)      |
-| Score (+)        |         | 18       | 11       | 11       |          |
-| Score (-)        |         | -21      | -17      | -44      |          |
+| Score (+)        |         | 0       | 18      | 11      |        11  |
+| Score (-)        |         | 0      | -21     | -17      |   -44       |
 | Total             |         | 0        | -3       | -6       | -33      |
 
 
@@ -50,5 +50,5 @@ Task 1- Assign weights to the objectives
 |            | Cost           | 4                | SENSORS COST IS MORE AND THE BELT ALSO                           |
 |            | Portability    | 1                | AS MANY ACCESSORIES THAT ARE USED NEED TO BE FITTED TO A CERTAIN PLACE |
 |            | Semi automatic  | 7                | LESS WORK IS GIVEN TO HANDS                                       |
-|            | User friendly   | 8                | MINIMISED HUMAN EFFORT NEEDED                                     |
+|            | User friendly   | 8                | MINIMIZED HUMAN EFFORT NEEDED                                     |
 
