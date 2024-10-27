@@ -27,9 +27,10 @@
 |  Material   |     NO        |     NO    |
 
 
-![Alt text](
-<img width="396" alt="Capture" src="https://github.com/user-attachments/assets/2a6cedc8-f2ad-44d0-903d-573b72417956">
-)
+FUNCTIONAL CLUSTERING(images/
+![image](https://github.com/user-attachments/assets/a8bfd451-ef0e-4cf8-8241-f0dcc2f98e22).png)
+
+
 
 
 
