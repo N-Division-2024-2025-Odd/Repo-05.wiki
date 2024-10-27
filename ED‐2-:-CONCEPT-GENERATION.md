@@ -20,6 +20,25 @@ graph TD
     Q --> R[FOLDING FLAPS]
     R --> S[MOVEMENT OF FABRIC]
 
+    style A fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style B fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style C fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style D fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style E fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style F fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style G fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style H fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style I fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style J fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style S fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style L fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style M fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style N fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style O fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style P fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style Q fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style R fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    
 ```
 
 
