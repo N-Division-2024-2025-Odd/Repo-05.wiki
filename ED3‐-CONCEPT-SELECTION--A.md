@@ -52,3 +52,27 @@ Task 1- Assign weights to the objectives
 |            | Semi automatic  | 7                | LESS WORK IS GIVEN TO HANDS                                       |
 |            | User friendly   | 8                | MINIMIZED HUMAN EFFORT NEEDED                                     |
 
+
+
+
+
+
+![CD 1](images/
+![image](https://github.com/user-attachments/assets/c7612981-e3a9-4760-891f-2dc50942d005)
+.png)
+
+![CD 2 ](images/
+![image](https://github.com/user-attachments/assets/13b94566-bbb0-4eff-bb81-9d760da4d563)
+.png)
+
+![CD 3 ](images/
+![image](https://github.com/user-attachments/assets/6a6ecb09-7270-49ec-85ab-28876cad1e61)
+.png)
+
+![CD 4 ](images/
+![image](https://github.com/user-attachments/assets/b8c4fbb8-4bb4-410d-bfab-c1412ae72cf9)
+.png)
+
+
+
+
