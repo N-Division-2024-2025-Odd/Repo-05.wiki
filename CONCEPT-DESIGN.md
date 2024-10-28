@@ -1,3 +1,4 @@
+
 | Functions from User Perspective | Functions from Designer Perspective |
 |---------------------------------|-------------------------------------|
 | FOLDING THE CLOTH               | SENSE THE FABRIC                    |                                   
