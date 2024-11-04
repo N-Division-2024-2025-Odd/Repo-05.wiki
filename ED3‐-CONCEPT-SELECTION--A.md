@@ -66,11 +66,12 @@ Task 1- Assign weights to the objectives
 .png)
 
 ![CD 3 ](images/
-![image](https://github.com/user-attachments/assets/6a6ecb09-7270-49ec-85ab-28876cad1e61)
+![image](https://github.com/user-attachments/assets/dd6e15b6-3939-40d2-af56-83a906fea4b0)
+
 .png)
 
 ![CD 4 ](images/
-![image](https://github.com/user-attachments/assets/b8c4fbb8-4bb4-410d-bfab-c1412ae72cf9)
+![image](https://github.com/user-attachments/assets/d39ce1fc-1a1a-4fcd-8778-8d1c339c3b0a)
 .png)
 
 
