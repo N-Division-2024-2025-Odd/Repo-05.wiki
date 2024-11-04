@@ -24,7 +24,7 @@
 
 PROBLEM DEFINITION:<br>
 
-1.1)Design a fabric folding machine that can automatically fold different clothes like shirts,pants and kurta, which is portable, efficient and user friendly. |   |   |   |   |   |  
+1.1)Design a fabric folding machine that can <span style="color: red;">automatically</span> fold different clothes like shirts,pants and kurta, which is portable, efficient and user friendly. |   |   |   |   |   |  
 -- | -- | -- | -- | -- | -- | --
 
 
