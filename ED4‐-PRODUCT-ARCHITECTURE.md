@@ -2,16 +2,16 @@
                    
 | SL. No.  | Subsystem           | 
 |----------|----------           |
-|   1      | Sensing the fabric  | 
-|   2      | Stacking            | 
-|   3      |Alert after use      |
+|   1      | HANDLING THE FABRIC | 
+|   2      | HANDLING OF FOLDED FABRIC| 
+|   3      |INDICATION      |
   
 |Activity 3  : Interaction Details |
 
 | SUBSYSTEM 1 | Subsystem   2 |Subsystem 3| 
 |----------   |---------------|-----------|          
 |   Spatial   |     NO        |     NO    |
-|   Data      |     YES       |     NO    |
+|   Data      |     YES       |     yes   |
 |  Material   |     NO        |     NO    |
  
 | SUBSYSTEM 2 | Subsystem   1 |Subsystem 3| 
