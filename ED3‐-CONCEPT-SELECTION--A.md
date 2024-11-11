@@ -74,7 +74,7 @@ Task 1- Assign weights to the objectives
 .png)
 
 **EXPLANATION:**
-Firstly the prototype is switched on via a switch that is remotely accessible. Then the next step is that we place a fabric on it . Then t
+> > > Firstly the prototype is switched on via a switch that is remotely accessible. Then the next step is that we place a fabric on it . Then the sensors present on the protoype check the alignment and also the presence of fabric. Next step is that the flaps on the right and left fold the sleeves. further the conveyer belt moves in the direction towards the roller where the roller will like stretch the fabric like make it evenly flat. Further then the cloth is feeded onto the roller which rolls the cloth and then the roll is removed manually and then a new roll is placed for the new cloth to be folded.
 
 ![CD 4 ](images/
 ![image](https://github.com/user-attachments/assets/d39ce1fc-1a1a-4fcd-8778-8d1c339c3b0a)
