@@ -14,11 +14,10 @@ graph TD
     D --> L[ALERT AFTER USE]
     L --> M[MACHINE ON/OFF]
     E --> N[STRAIGHT]
-    E --> O[CROSS]
-    E --> P[ROLL]
-    I --> Q[MOVEMENT OF FLAPS]
-    Q --> R[FOLDING FLAPS]
-    R --> S[MOVEMENT OF FABRIC]
+    E --> O[ROLL]
+    I --> P[MOVEMENT OF FLAPS]
+    P --> Q[FOLDING FLAPS]
+    Q --> R[MOVEMENT OF FABRIC]
 
     style A fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
     style B fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
