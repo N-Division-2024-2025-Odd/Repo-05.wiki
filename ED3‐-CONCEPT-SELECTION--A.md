@@ -71,8 +71,10 @@ Task 1- Assign weights to the objectives
 
 ![CD 3 ](images/
 ![image](https://github.com/user-attachments/assets/dd6e15b6-3939-40d2-af56-83a906fea4b0)
-
 .png)
+
+**EXPLANATION:**
+Firstly the prototype is switched on via a switch that is remotely accessible. Then the next step is that we place a fabric on it . Then t
 
 ![CD 4 ](images/
 ![image](https://github.com/user-attachments/assets/d39ce1fc-1a1a-4fcd-8778-8d1c339c3b0a)
