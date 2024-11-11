@@ -5,7 +5,7 @@
 | 2. What is the time needed to fold each cloth?     | 20 seconds             |           |          | YES        |
 | 3. What type of cloth should the machine fold?      | Shirt, pant, Kurta     | YES       |          |            |
 | 4. What is the warranty period?                     | 1 year                 |           |          | YES        |
-| 5. What is the budget?                             | Maximum 3000           |           |          | YES        |
+| 5. What is the budget?                             | Maximum Rs3000           |           |          | YES        |
 | 6. What is the purpose of the machine?              | Personal               | YES       |          |            |
 | 7. How many fabrics at a time?                      | 1                      |           |          | YES        |
 | 8. What is the mode of the machine?                 | Semi automatic         | YES       |          |            |
