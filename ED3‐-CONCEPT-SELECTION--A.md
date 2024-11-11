@@ -11,16 +11,20 @@ Task 1- Assign weights to the objectives
 | User Friendly    | 6       |    
 
 
-| Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
-|-------------------|---------|----------|----------|----------|----------|
-| Maintenance       | 7       | datum    | (+)      | -        | -        |
-| Cost              | 9       | datum    | -        | - -      | - -      |
-| Portability       | 5       | datum    | (+)      | (+)      | (+)      |
-| Semi Automatic     | 6       | datum    | -        | (+)      | -        |
-| User Friendly     | 6       | datum    | -        | -        | (+)      |
-| Score (+)        |         | 0       | 18      | 11      |        11  |
-| Score (-)        |         | 0      | -21     | -17      |   -44       |
-| Total             |         | 0        | -3       | -6       | -33      |
+| Design Objectives            | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|-------------------           |--------- |----------|----------|----------|----------|
+| Maintenance                  | 7        | datum    | (-)      | -        | --       |
+| Cost                         | 9        | datum    | (-)      | - -      | --       |
+| Portability                  | 5        | datum    | (+)      | (+)      | (+)      |
+| Semi Automatic               | 6        | datum    |   0      | (+)      | --       |
+| User Friendly                | 6        | datum    | (+)      | -        | (+)      |
+|Fold different types of fabric| 7        | datum    | (+)      | -        | (++)     |
+|Feasible for personal use     | 5        | datum    | (-)      | -        | -        |
+|Efficiency                    | 7        | datum    |  0       | --       | +        |
+|Aesthetically pleasing        | 5        | datum    |  (-)     | 0        | -        |
+| Score (+)                    |          | 0        | 18       | 11       |      11  |
+| Score (-)                    |          | 0        | -26      | -17      |   -44    |
+| Total                        |          | 0        | -8       | -6       | -33      |
 
 
 
