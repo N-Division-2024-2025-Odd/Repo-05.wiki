@@ -16,11 +16,6 @@
 |  Material   |     NO        |     NO    |   YES       |
 
  
-| SUBSYSTEM 2 | Subsystem   1 |Subsystem 3|  Subsystem 4 |
-|----------   |---------------|-----------|--------------|       
-|   Spatial   |     NO        |     NO    |    NO        |
-|   Data      |     YES       |     YES   |    NO        |
-|  Material   |     NO        |     NO    |    NO        |
 
 | SUBSYSTEM 3 | Subsystem   1 |Subsystem 2| Subsystem 4  |
 |----------   |---------------|-----------|--------------|          
@@ -37,7 +32,7 @@
 
 
 
-FUNCTIONAL CLUSTERING(images/
+FUNCTIONAL CLUSTERING
 
 ![image](https://github.com/user-attachments/assets/7b8493ae-5b2c-4b16-899e-151a987cf136)
 .png)
