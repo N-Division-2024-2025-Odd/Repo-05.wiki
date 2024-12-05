@@ -22,9 +22,9 @@ Task 1- Assign weights to the objectives
 |Feasible for personal use     | 5        | datum    | (-)      | -        | -        |
 |Efficiency                    | 7        | datum    |  0       | --       | +        |
 |Aesthetically pleasing        | 5        | datum    |  (-)     | 0        | -        |
-| Score (+)                    |          | 0        | 18       | 11       |      11  |
-| Score (-)                    |          | 0        | -26      | -17      |   -44    |
-| Total                        |          | 0        | -8       | -6       | -33      |
+| Score (+)                    |          | 0        | 11       | 11       |      11  |
+| Score (-)                    |          | 0        | -26      | -37      |   -44    |
+| Total                        |          | 0        | -15      | -36       | -33      |
 
 
 
