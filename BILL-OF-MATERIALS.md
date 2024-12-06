@@ -1,6 +1,6 @@
 | Sl. No. | Part Name / Drawing                        | Person Responsible | Name of the Material | Specification     | Qty | Fabrication Process if Needed  |
 |---------|--------------------------------------------|--------------------|----------------------|-------------------|-----|--------------------------------|
-| 1       | Supporting panel of the conveyor system    |                    | Acrylic sheet         | 30x5x0.2 cm       | 2   | Laser cutting                 |
+| 1       | Supporting panel of the conveyor system    |                    | Acrylic sheet         | 30x5x0.5 cm       | 2   | Laser cutting                 |
 | 2       | Conveyor belt                              |                    | Rexin sheet           | 18x60x0.1 cm      | 1   | -                              |
 | 3       | Side panels                                |                    | Foam sheet            | 30x10x0.5 cm      | 2   | Cutting                        |
 | 4       | Front panel                                |                    | Acrylic sheet         | 20x8x0.1 cm       | 1   | Cutting                        |
