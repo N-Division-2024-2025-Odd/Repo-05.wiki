@@ -1,7 +1,7 @@
 
 | Questions                                          | Answers                | Objective | Function | Constraint |
 |----------------------------------------------------|------------------------|-----------|----------|------------|
-| 1. What is the size of the machine?                | 1ft * 1ft             |           |          | YES        |
+| 1. What is the size of the machine?                | 1.5ft * 1ft             |           |          | YES        |
 | 2. What is the time needed to fold each cloth?     | 20 seconds             |           |          | YES        |
 | 3. What type of cloth should the machine fold?      | Shirt, pant, Kurta     | YES       |          |            |
 | 4. What is the warranty period?                     | 1 year                 |           |          | YES        |
