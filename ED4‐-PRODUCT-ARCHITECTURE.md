@@ -34,8 +34,8 @@
 
 FUNCTIONAL CLUSTERING
 
-![image](https://github.com/user-attachments/assets/7b8493ae-5b2c-4b16-899e-151a987cf136)
-.png)
+![Screenshot 2024-12-06 141939](https://github.com/user-attachments/assets/f93008a9-538c-465a-ad27-41f4947d7fab)
+
 
 
 
