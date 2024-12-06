@@ -3,27 +3,25 @@
 graph TD
     A[FUNCTION TREE]
     A --> B[HANDLING FABRIC]
-    A --> C[HANDLING OF FOLDED FABRIC]
-    A --> D[INDICATION]
-    A --> E[TYPES OF FOLDING]
+    A --> C[INDICATION]
+    A --> D[TYPES OF FOLDING]
     B --> F[ FABRIC FEEDING]
     F --> G[SENSE THE FABRIC ]
-    G --> H[STRETCHING FABRIC]
-    H --> I[ALINGNMENT SENSING]
-    C --> J[STACKING]
-    D --> L[ALERT AFTER USE]
+    G --> H[ALINGNMENT SENSING]
+    H --> I[MOVEMENT OF FLAPS]
+    I --> J[FOLDING FLAPS]
+    J --> K[MOVEMENT OF FABRIC]
+    C --> L[ALERT AFTER USE]
     L --> M[MACHINE ON/OFF]
-    E --> N[STRAIGHT]
-    E --> O[ROLL]
-    I --> P[MOVEMENT OF FLAPS]
-    P --> Q[FOLDING FLAPS]
-    Q --> R[MOVEMENT OF FABRIC]
+    D --> N[STRAIGHT]
+    N --> O[ROLL] 
+    
 
     style A fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
     style B fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
     style C fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
     style D fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
-    style E fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+   
     style F fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
     style G fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
     style H fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
@@ -34,9 +32,8 @@ graph TD
     style M fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
     style N fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
     style O fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
-    style P fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
-    style Q fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
-    style R fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    style K fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
+    
     
 ```
 
