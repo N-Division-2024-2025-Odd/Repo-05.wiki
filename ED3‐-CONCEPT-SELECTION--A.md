@@ -55,7 +55,7 @@ Task 1- Assign weights to the objectives
 |            | Fold different types of fabric | 8               | Compatible to fold different types of clothes                                                |
 |            | Feasible for personal use      | 4               | IT IS BIG IN SIZE AND HANDLING IS QUITE TOUGH                                                |
 |            | Efficiency                     | 7               | It consumes less power and runs for long time                                                |
-|            | Aesthetically pleasing         | 4               |                                                                                             |
+|            | Aesthetically pleasing         | 4               | Since heavy components are used the outlook is not eye catching                                                                                         |
 |            | User friendly                  | 4               | AS NO HUMAN EFFORT IS NEEDED ITS FRIENDLY TO USE                                             |
 | 3          | Maintenance                    | 6               | NORMAL ACCESSORIES USED THAT NEED LESS CARE                                                  |
 |            | Cost                            | 5               | MILD COSTLY ACCESSORIES USED                                                                 |
@@ -64,12 +64,12 @@ Task 1- Assign weights to the objectives
 |            | Fold different types of fabric | 6               | COMPATIBLE TO FOLD DIFFERENT TYPES OF CLOTHES                                                 |
 |            | Feasible for personal use      | 3               | SINCE ROBOTIC ARM AND SUCH HEAVY COMPONENTS ARE USED IT IS NOT FEASIBLE                      |
 |            | Efficiency                     | 7               | IT CONSUMES LESS POWER AND RUNS FOR LONG TIME                                                |
-|            | Aesthetically pleasing         | 6               |                                                                                             |
+|            | Aesthetically pleasing         | 6               | ALL THE COMPONENTS ARE CONCEALED AND HAS A CLEAN AND NEAT LOOK                                                                                        |
 |            | User friendly                  | 9               | NEGLIGIBLE HUMAN EFFORT NEEDED                                                                |
 | 4          | Maintenance                    | 5               | SOMEWHAT HARD AS MANY ACCESSORIES ARE USED                                                   |
-|            | Feasible for personal use      | 4               |                                                                                             |
-|            | Efficiency                     | 8               | MORE EFFICIENT AS                                                                             |
-|            | Aesthetically pleasing         | 4               |                                                                                             |
+|            | Feasible for personal use      | 4               | AS NO HUMAN EFFORT IS NEEDED ITS FRIENDLY TO USE                                                                                           |
+|            | Efficiency                     | 8               | MORE EFFICIENT AS ADVANCED TECHNOLOGIES ARE USED                                                                       |
+|            | Aesthetically pleasing         | 4               | COMPLEX MECHANISMS DOESN'T MAKE IT LOOK AESTHETIC                                                                                  |
 |            | Cost                            | 4               | SENSORS COST IS MORE AND THE BELT ALSO                                                        |
 |            | Portability                    | 1               | AS MANY ACCESSORIES THAT ARE USED NEED TO BE FITTED TO A CERTAIN PLACE                       |
 |            | Semi automatic                 | 7               | LESS WORK IS GIVEN TO HANDS                                                                  |
