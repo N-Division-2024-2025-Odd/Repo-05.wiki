@@ -14,7 +14,7 @@ graph TD
     C --> L[ALERT AFTER USE]
     L --> M[MACHINE ON/OFF]
     D --> N[STRAIGHT]
-    N --> O[ROLL] 
+    D --> O[ROLL] 
     
 
     style A fill:#ffffff,stroke:#333,stroke-width:2px, color:#9370DB;
