@@ -5,7 +5,7 @@
 | 3       | Side panels                                |                    | Foam sheet            | 30x10x0.5 cm      | 2   | Cutting                        |
 | 4       | Front panel                                |                    | Acrylic sheet         | 20x8x0.1 cm       | 1   | Cutting                        |
 | 5       | Mounting bracket for DC motor              |                    | Acrylic sheet         | 8x4x0.2 cm        | 1   | Laser cutting and bending      |
-| 6       | Stepper motor                          |                    | Off the shelf (OTS)   |        | 1   | -                              |
+| 6       | DC geared motor                          |                    | Off the shelf (OTS)   | 12V-60RPM       | 1   | -                              |
 | 7       | Micro servo motor - SG 90                 |                    | Off the shelf (OTS)   | 5gm-cm 180 degree | 3   | -                              |
 | 8       | Motor driver                               |                    | Off the shelf (OTS)   | Relay double channel - 5V | 3   | -                              |
 | 9       | Jumper wires                               |                    | Off the shelf (OTS)   | M-M               | -   | -                              |
