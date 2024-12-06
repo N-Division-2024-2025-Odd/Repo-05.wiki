@@ -6,7 +6,7 @@ Task 1- Assign weights to the objectives
 |--------------------------------------|---------|
 | Maintenance                          | 7       |
 | Cost                                  | 9       |
-| User Friendly                        |         |
+| User Friendly                        |      6   |
 | Fold Different Types of Fabric       | 5       |
 | Feasible for Personal Use           | 5       |
 | Efficiency                           | 7       |
