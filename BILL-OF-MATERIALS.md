@@ -10,5 +10,5 @@
 | 8       | Motor driver                               |                    | Off the shelf (OTS)   | Relay double channel - 5V | 3   | -                              |
 | 9       | Jumper wires                               |                    | Off the shelf (OTS)   | M-M               | -   | -                              |
 | 10      | Jumper wires                               |                    | Off the shelf (OTS)   | M-F               | -   | -                              |
-| 11      | Hinges                                     |                    | Off the shelf (OTS)   | -                 | -   | -                              |
+| 11      | Hinges                                     |                    | Off the shelf (OTS)   | -                 |2   | -                              |
 | 12      | Arduino mega 256                          |                    | Off the shelf (OTS)   | -                 | 1   | -                              |
