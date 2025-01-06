@@ -16,3 +16,12 @@
 ![WhatsApp Image 2024-12-06 at 2 11 29 PM](https://github.com/user-attachments/assets/06a1807f-66d2-47b5-8137-d0909146fc84)
 
 ![WhatsApp Image 2024-12-06 at 14 04 48](https://github.com/user-attachments/assets/ffacdaec-699e-4632-8784-2174ac7221eb)
+
+**CIRCUIT:**
+
+
+
+![image](https://github.com/user-attachments/assets/36120368-4f92-413f-81fd-a428ae0f61cb)
+
+
+
