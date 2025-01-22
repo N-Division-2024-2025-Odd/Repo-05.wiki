@@ -38,6 +38,10 @@ Total Embodied Energy 3 =85 * 0.003125 * 2=0.53125
 
 Total Embodied Energy 3 =85 * 0.0025 =0.2125 
 
+
+ALTERNATIVE MATERIAL:
+**MYCELIUM FOAM-10-20 MJ/kg **
+
 **ACRYLIC SHEET:**
 
 
@@ -59,6 +63,12 @@ Total Embodied Energy 2 =117 * 0.0966=11.3022
 
 Total Embodied Energy 3 =117 * 0.05175 * 2=12.1095
 
+
+ALTERNATIVE MATERIAL:
+**POLYCARBONATE SHEETS (PC) (Recycled or Bio-based)-100MJ/Kg**
+
+
+
 **NYLON ROD:**
 
 
@@ -67,6 +77,12 @@ VOLUME= 0.24 * 0.008 * 0.008=0.00001536
 WEIGHT=115 * 0.00001536=0.01386624
  
 Total Embodied Energy=148 * 0.02773248 * 2=8.20881408
+
+
+ALTERNATIVE MATERIAL:
+**Polyethylene (PE) Rod-60-90 MJ/Kg**
+
+
 
 **HINGES:**
 
