@@ -39,8 +39,11 @@ Total Embodied Energy 3 =85 * 0.003125 * 2=0.53125
 Total Embodied Energy 3 =85 * 0.0025 =0.2125 
 
 
+
 ALTERNATIVE MATERIAL:
-**MYCELIUM FOAM-10-20 MJ/kg **
+**MYCELIUM FOAM-10-20 MJ/kg**
+
+
 
 **ACRYLIC SHEET:**
 
@@ -62,6 +65,7 @@ Total Embodied Energy 1 =117 * 0.129375 * 2=30.27375
 Total Embodied Energy 2 =117 * 0.0966=11.3022
 
 Total Embodied Energy 3 =117 * 0.05175 * 2=12.1095
+
 
 
 ALTERNATIVE MATERIAL:
