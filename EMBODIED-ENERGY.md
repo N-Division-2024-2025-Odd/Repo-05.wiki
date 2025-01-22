@@ -1,6 +1,6 @@
 
 
-| SL.NO | NAME OF CONSUMABLES | SPECIFICATION | VOLUME | WEIGHT  | QUANTITY | TOTAL VOLUME | TOTAL WEIGHT | unit Embodied energy| Total Embodied energy |
+| SL.NO | NAME OF CONSUMABLES | SPECIFICATION | VOLUME | WEIGHT  | QUANTITY | TOTAL VOLUME | TOTAL WEIGHT | UNIT EMOBODIED ENERGY | TOTAL EMBODIED ENERGY |
 |----------|----------|----------|----------|----------|----------|----------|----------|----------|-----------|
 | 1.   |FOAM SHEET  | 0.40 * 0.30 * 0.012  |  0.0144 | 0.36  | 1  | 0.00144 | 0.36 | 85 | 3.06 |
 | 2.  | FOAM SHEET  | 0.275 * 0.05 * 0.05 | 0.0006875  | 0.01718  | 2 | 0.001375  | 0.034375  | 85 | 2.921   |
