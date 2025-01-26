@@ -1,7 +1,7 @@
 # 3D MODELLING: # 
 
 
-
+**SIDE VIEW**
 ![image](https://github.com/user-attachments/assets/1e3663e4-97d9-4060-b1fd-679bb2ede107)
 ![image](https://github.com/user-attachments/assets/65595cc7-33d0-4584-a378-9f5a48c84783)
 ![image](https://github.com/user-attachments/assets/79574efe-d60c-4980-a385-5251d1d73a94)
